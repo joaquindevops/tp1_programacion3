@@ -26,7 +26,7 @@ export default function NotasLayout({ children }) {
               <ul>
                 {categoria.notes.map((nota, index) => (
                   <li key={index} className="pl-4 cursor-pointer transition-all duration-200 hover:scale-105">
-                    <Link href={`/notes/${nota.toLowerCase().replace(/\s+/g, "-")}`}> {nota} </Link>                 
+                    <Link href={`/notes/${nota.toLowerCase().replace(/\s+/g, "-")}`}> {nota} </Link>
                   </li>
                 ))}
               </ul>

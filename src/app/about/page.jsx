@@ -17,7 +17,7 @@ export default function page() {
         {/* Seccion que muestre mis notas */}
         <section className='w-full h-64 my-8 p-6 rounded-lg flex flex-col bg-zinc-800 text-white justify-between'>
           <div>
-            <h1 className='font-semibold text-lg'>Esta ruta esta de ejemplo!!</h1>
+            <h1 className='font-semibold text-lg'>Estamos creando una pagina de notas para estudiar next.js</h1>
           </div>
         </section>
 
